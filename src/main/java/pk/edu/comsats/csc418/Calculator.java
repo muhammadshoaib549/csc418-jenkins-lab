@@ -1,4 +1,3 @@
-cat > src/main/java/pk/edu/comsats/csc418/Calculator.java << 'EOF'
 package pk.edu.comsats.csc418;
 
 public class Calculator {
@@ -22,4 +21,3 @@ public class Calculator {
         return a / b;
     }
 }
-EOF

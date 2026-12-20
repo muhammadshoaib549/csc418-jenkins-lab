@@ -1,4 +1,3 @@
-cat > src/main/java/pk/edu/comsats/csc418/App.java << 'EOF'
 package pk.edu.comsats.csc418;
 
 import com.sun.net.httpserver.HttpExchange;
@@ -67,4 +66,3 @@ public class App {
         }
     }
 }
-EOF
